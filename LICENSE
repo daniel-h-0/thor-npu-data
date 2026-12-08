@@ -1,0 +1,12 @@
+CC0 1.0 Universal (Public Domain Dedication)
+
+The dataset files under data/ (and mirrored under site/data/) in this repository
+are dedicated to the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+To the extent possible under law, the contributors have waived all copyright and
+related or neighboring rights to the anonymized hardware compatibility and
+benchmark measurements in data/.
+
+Workflow definitions (.github/) and the static dashboard (site/index.html) are
+generated from Thor NPU Kit under GNU GPL v3.0 or later.

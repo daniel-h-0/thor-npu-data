@@ -1,0 +1,254 @@
+{
+  "generated_date": "2026-12-08",
+  "license": "CC0-1.0",
+  "other_devices": {
+    "by_hexagon_generation": {},
+    "by_soc_model": {},
+    "distinct_units": 0,
+    "total_records": 0,
+    "unsigned_pd_yes": 0
+  },
+  "schema_version": 1,
+  "thor": {
+    "by_bootloader_state": {},
+    "by_check_result": {},
+    "by_chip_sku": {},
+    "by_firmware": {},
+    "by_selinux": {},
+    "by_subset_parts": {},
+    "distinct_units": 0,
+    "lsfg": {
+      "motion_checksums": {},
+      "psnr_median_db": null,
+      "runs_with_dll": 0,
+      "runs_without_dll": 0,
+      "timings": {
+        "2x": {
+          "fast_enough": 0,
+          "max_ms": null,
+          "median_ms": null,
+          "min_ms": null,
+          "n": 0
+        },
+        "3x": {
+          "fast_enough": 0,
+          "max_ms": null,
+          "median_ms": null,
+          "min_ms": null,
+          "n": 0
+        },
+        "4x": {
+          "fast_enough": 0,
+          "max_ms": null,
+          "median_ms": null,
+          "min_ms": null,
+          "n": 0
+        }
+      }
+    },
+    "qnn_upscalers": {
+      "all_exact": 0,
+      "by_network": {
+        "artcnn-c4f16": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "fsrcnnx-16-0-4-1": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "quicksrnet-large": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "quicksrnet-medium": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "quicksrnet-medium-guard": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "quicksrnet-small": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "quicksrnet-small-guard": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "sesr-m11": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "sesr-m5": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "sesr-m7": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        }
+      },
+      "none_exact": 0,
+      "partial": 0,
+      "runs": 0
+    },
+    "tensor": {
+      "by_width": {
+        "16": {
+          "crashed": 0,
+          "exact": 0,
+          "failed": 0,
+          "mod8_slot_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repeat_varied": 0,
+          "wrong": 0
+        },
+        "24": {
+          "crashed": 0,
+          "exact": 0,
+          "failed": 0,
+          "mod8_slot_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repeat_varied": 0,
+          "wrong": 0
+        },
+        "32": {
+          "crashed": 0,
+          "exact": 0,
+          "failed": 0,
+          "mod8_slot_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repeat_varied": 0,
+          "wrong": 0
+        },
+        "8": {
+          "crashed": 0,
+          "exact": 0,
+          "failed": 0,
+          "mod8_slot_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repeat_varied": 0,
+          "wrong": 0
+        }
+      },
+      "runs": 0,
+      "status_counts": {}
+    },
+    "total_records": 0,
+    "vector_status": {}
+  }
+}

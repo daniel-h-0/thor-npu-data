@@ -1,0 +1,66 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+name: Sync community hardware reports
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+    inputs:
+      status_filter:
+        description: 'Intake status to pull (pending, approved, or all)'
+        default: 'all'
+        required: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          repository: daniel-h-0/thor-npu-kit
+          path: .kit
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Pull sanitized records from intake worker
+        env:
+          INTAKE_URL: ${{ vars.INTAKE_URL }}
+          EXPORT_TOKEN: ${{ secrets.EXPORT_TOKEN }}
+          STATUS_FILTER: ${{ inputs.status_filter || 'all' }}
+        run: |
+          if [ -z "$INTAKE_URL" ] || [ -z "$EXPORT_TOKEN" ]; then
+            echo "INTAKE_URL variable and EXPORT_TOKEN secret must both be configured." >&2
+            exit 1
+          fi
+          curl -fsSL -H "Authorization: Bearer ${EXPORT_TOKEN}" \
+            "${INTAKE_URL%/}/v1/export?status=${STATUS_FILTER}" \
+            -o incoming.json
+      - name: Validate and publish dataset artifacts
+        run: |
+          python3 .kit/tools/publish_dataset.py incoming.json --out . --include-pending --strict
+      - name: Open or update review PR if dataset changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          rm -f incoming.json
+          rm -rf .kit
+          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
+            echo "No dataset changes."
+            exit 0
+          fi
+          BRANCH="sync/incoming-reports"
+          git config user.name "thor-npu-sync[bot]"
+          git config user.email "thor-npu-sync@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add data/ site/
+          git commit -m "Sync anonymized hardware reports ($(date -u +%Y-%m-%d))"
+          git push --force origin "$BRANCH"
+          if ! gh pr list --head "$BRANCH" --state open --json number -q '.[0].number' | grep -q .; then
+            gh pr create --head "$BRANCH" --base main \
+              --title "Sync anonymized reports ($(date -u +%Y-%m-%d))" \
+              --body "Automated export from the intake worker. Review the diff for anomalies before merging; merging deploys GitHub Pages."
+          fi
