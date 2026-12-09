@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-08",
+  "generated_date": "2026-12-09",
   "license": "CC0-1.0",
   "other_devices": {
     "by_hexagon_generation": {},
@@ -11,52 +11,66 @@
   "schema_version": 1,
   "thor": {
     "by_bootloader_state": {
-      "unlocked": 1
+      "unlocked": 2
     },
     "by_check_result": {
+      "eligible": 1,
       "running": 1
     },
     "by_chip_sku": {
-      "QCS_KALAMAP-3-AC": 1
+      "QCS_KALAMAP-3-AC": 2
     },
     "by_firmware": {
-      "Thor_V1.0.0.377_20260206_165408_user": 1
+      "Thor_V1.0.0.377_20260206_165408_user": 2
     },
     "by_selinux": {
-      "Permissive": 1
+      "Permissive": 2
     },
     "by_subset_parts": {
-      "8000": 1
+      "8000": 2
     },
-    "distinct_units": 1,
+    "distinct_units": 2,
+    "dsp": {
+      "by_generation": {
+        "V73": 1
+      },
+      "by_hvx_128b": {
+        "4": 1
+      },
+      "by_vtcm_mb": {
+        "8 MiB": 1
+      },
+      "runs": 1,
+      "unsigned_pd_yes": 1
+    },
     "lsfg": {
       "motion_checksums": {
-        "d4dfc9c6": 1
+        "d4dfc9c6": 2
       },
       "psnr_median_db": 36.6,
-      "runs_with_dll": 1,
+      "runs_with_dll": 2,
       "runs_without_dll": 0,
       "timings": {
         "2x": {
-          "fast_enough": 1,
-          "max_ms": 11.2,
-          "median_ms": 11.2,
+          "fast_enough": 2,
+          "max_ms": 11.3,
+          "median_ms": 11.25,
           "min_ms": 11.2,
-          "n": 1
+          "n": 2
         },
         "3x": {
-          "fast_enough": 1,
-          "max_ms": 19.4,
-          "median_ms": 19.4,
+          "fast_enough": 2,
+          "max_ms": 19.7,
+          "median_ms": 19.55,
           "min_ms": 19.4,
-          "n": 1
+          "n": 2
         },
         "4x": {
-          "fast_enough": 1,
-          "max_ms": 27.6,
-          "median_ms": 27.6,
+          "fast_enough": 2,
+          "max_ms": 27.9,
+          "median_ms": 27.75,
           "min_ms": 27.6,
-          "n": 1
+          "n": 2
         }
       }
     },
@@ -192,7 +206,7 @@
       "by_width": {
         "16": {
           "crashed": 0,
-          "exact": 1,
+          "exact": 2,
           "failed": 0,
           "mod8_slot_counts": [
             0,
@@ -209,7 +223,7 @@
         },
         "24": {
           "crashed": 0,
-          "exact": 0,
+          "exact": 1,
           "failed": 0,
           "mod8_slot_counts": [
             0,
@@ -226,7 +240,7 @@
         },
         "32": {
           "crashed": 0,
-          "exact": 0,
+          "exact": 1,
           "failed": 0,
           "mod8_slot_counts": [
             0,
@@ -243,7 +257,7 @@
         },
         "8": {
           "crashed": 0,
-          "exact": 1,
+          "exact": 2,
           "failed": 0,
           "mod8_slot_counts": [
             0,
@@ -259,14 +273,15 @@
           "wrong": 0
         }
       },
-      "runs": 1,
+      "runs": 2,
       "status_counts": {
+        "exact": 1,
         "fault": 1
       }
     },
-    "total_records": 1,
+    "total_records": 2,
     "vector_status": {
-      "exact_all": 1
+      "exact_all": 2
     }
   }
 }
