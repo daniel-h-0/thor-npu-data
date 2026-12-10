@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-09",
+  "generated_date": "2026-12-10",
   "license": "CC0-1.0",
   "other_devices": {
     "by_hexagon_generation": {
@@ -16,71 +16,71 @@
   "thor": {
     "by_bootloader_state": {
       "locked": 1,
-      "unlocked": 14
+      "unlocked": 19
     },
     "by_check_result": {
-      "eligible": 12,
+      "eligible": 17,
       "running": 3
     },
     "by_chip_sku": {
-      "QCS_KALAMAP-3-AC": 15
+      "QCS_KALAMAP-3-AC": 20
     },
     "by_firmware": {
-      "Thor_V1.0.0.377_20260206_165408_user": 15
+      "Thor_V1.0.0.377_20260206_165408_user": 20
     },
     "by_selinux": {
-      "Permissive": 15
+      "Permissive": 20
     },
     "by_subset_parts": {
-      "8000": 15
+      "8000": 20
     },
-    "distinct_units": 15,
+    "distinct_units": 20,
     "dsp": {
       "by_generation": {
-        "V73": 11
+        "V73": 14
       },
       "by_hvx_128b": {
-        "4": 11
+        "4": 14
       },
       "by_vtcm_mb": {
-        "8 MiB": 11
+        "8 MiB": 14
       },
-      "runs": 11,
-      "unsigned_pd_yes": 11
+      "runs": 14,
+      "unsigned_pd_yes": 14
     },
     "lsfg": {
       "motion_checksums": {
-        "d4dfc9c6": 11
+        "d4dfc9c6": 13
       },
       "psnr_median_db": 36.6,
-      "runs_with_dll": 14,
+      "runs_with_dll": 19,
       "runs_without_dll": 1,
       "timings": {
         "2x": {
-          "fast_enough": 13,
-          "max_ms": 11.8,
+          "fast_enough": 17,
+          "max_ms": 12.0,
           "median_ms": 11.3,
           "min_ms": 11.2,
-          "n": 13
+          "n": 17
         },
         "3x": {
-          "fast_enough": 13,
-          "max_ms": 20.4,
+          "fast_enough": 17,
+          "max_ms": 20.7,
           "median_ms": 19.7,
           "min_ms": 19.4,
-          "n": 13
+          "n": 17
         },
         "4x": {
-          "fast_enough": 13,
-          "max_ms": 29.0,
+          "fast_enough": 17,
+          "max_ms": 29.6,
           "median_ms": 28.0,
           "min_ms": 27.6,
-          "n": 13
+          "n": 17
         }
       }
     },
     "qnn_upscalers": {
-      "all_exact": 3,
+      "all_exact": 4,
       "by_network": {
         "artcnn-c4f16": {
           "exec_max_ms": 1.87,
@@ -88,69 +88,69 @@
           "exec_min_ms": 1.68,
           "failed": 2,
           "not_tested": 0,
-          "ok": 5,
-          "prepare_median_ms": 4623.0,
+          "ok": 8,
+          "prepare_median_ms": 4765.0,
           "psnr_median_db": 45.43,
           "refused": 0,
           "repeats_differ": 2
         },
         "fsrcnnx-16-0-4-1": {
           "exec_max_ms": 2.36,
-          "exec_median_ms": 2.31,
+          "exec_median_ms": 2.32,
           "exec_min_ms": 2.27,
-          "failed": 2,
+          "failed": 3,
           "not_tested": 0,
-          "ok": 5,
-          "prepare_median_ms": 4251.0,
+          "ok": 7,
+          "prepare_median_ms": 4201.5,
           "psnr_median_db": 41.4,
           "refused": 0,
-          "repeats_differ": 2
+          "repeats_differ": 3
         },
         "quicksrnet-large": {
           "exec_max_ms": 11.67,
           "exec_median_ms": 11.61,
           "exec_min_ms": 11.51,
-          "failed": 4,
+          "failed": 5,
           "not_tested": 0,
-          "ok": 3,
-          "prepare_median_ms": 2414.0,
+          "ok": 5,
+          "prepare_median_ms": 2417.5,
           "psnr_median_db": 44.13,
           "refused": 0,
           "repeats_differ": 4
         },
         "quicksrnet-medium": {
-          "exec_max_ms": 1.67,
+          "exec_max_ms": 1.79,
           "exec_median_ms": 1.61,
           "exec_min_ms": 1.57,
-          "failed": 4,
+          "failed": 5,
           "not_tested": 0,
-          "ok": 3,
-          "prepare_median_ms": 1860.0,
+          "ok": 5,
+          "prepare_median_ms": 1880.0,
           "psnr_median_db": 43.48,
           "refused": 0,
           "repeats_differ": 3
         },
         "quicksrnet-medium-guard": {
           "exec_max_ms": 5.24,
-          "exec_median_ms": 5.2,
+          "exec_median_ms": 5.205,
           "exec_min_ms": 5.14,
-          "failed": 2,
+          "failed": 3,
           "not_tested": 0,
-          "ok": 5,
-          "prepare_median_ms": 1015.0,
+          "ok": 7,
+          "prepare_median_ms": 1028.0,
           "psnr_median_db": 43.48,
           "refused": 0,
           "repeats_differ": 1
         },
         "quicksrnet-small": {
-          "exec_max_ms": 1.09,
+          "exec_max_ms": 1.38,
           "exec_median_ms": 1.01,
           "exec_min_ms": 0.97,
-          "failed": 4,
+          "failed": 5,
           "not_tested": 0,
-          "ok": 3,
-          "prepare_median_ms": 656.0,
-          "psnr_median_db": 41.67,
+          "ok": 5,
+          "prepare_median_ms": 659.5,
+          "psnr_median_db": 41.68,
           "refused": 0,
           "repeats_differ": 3
         },
@@ -158,34 +158,34 @@
           "exec_max_ms": 2.74,
           "exec_median_ms": 2.68,
           "exec_min_ms": 2.64,
-          "failed": 2,
+          "failed": 3,
           "not_tested": 0,
-          "ok": 5,
-          "prepare_median_ms": 950.0,
+          "ok": 7,
+          "prepare_median_ms": 987.5,
           "psnr_median_db": 41.68,
           "refused": 0,
           "repeats_differ": 1
         },
         "sesr-m11": {
           "exec_max_ms": 4.7,
-          "exec_median_ms": 4.54,
+          "exec_median_ms": 4.55,
           "exec_min_ms": 4.5,
-          "failed": 2,
+          "failed": 3,
           "not_tested": 0,
-          "ok": 5,
-          "prepare_median_ms": 5750.0,
+          "ok": 7,
+          "prepare_median_ms": 5904.5,
           "psnr_median_db": 42.15,
           "refused": 0,
-          "repeats_differ": 2
+          "repeats_differ": 3
         },
         "sesr-m5": {
           "exec_max_ms": 2.34,
-          "exec_median_ms": 2.23,
+          "exec_median_ms": 2.235,
           "exec_min_ms": 2.19,
           "failed": 2,
           "not_tested": 0,
-          "ok": 5,
-          "prepare_median_ms": 4913.0,
+          "ok": 8,
+          "prepare_median_ms": 4983.5,
           "psnr_median_db": 42.45,
           "refused": 0,
           "repeats_differ": 2
@@ -196,46 +196,29 @@
           "exec_min_ms": 2.66,
           "failed": 2,
           "not_tested": 0,
-          "ok": 5,
-          "prepare_median_ms": 3829.0,
+          "ok": 8,
+          "prepare_median_ms": 3862.0,
           "psnr_median_db": 42.45,
           "refused": 0,
           "repeats_differ": 2
         }
       },
       "none_exact": 2,
-      "partial": 2,
-      "runs": 7
+      "partial": 4,
+      "runs": 10
     },
     "tensor": {
       "by_width": {
         "16": {
           "crashed": 0,
-          "exact": 11,
+          "exact": 15,
           "failed": 0,
           "mod8_slot_counts": [
             2,
             0,
-            1,
-            0,
-            0,
-            1,
-            0,
-            1
-          ],
-          "repeat_varied": 2,
-          "wrong": 3
-        },
-        "24": {
-          "crashed": 0,
-          "exact": 10,
-          "failed": 0,
-          "mod8_slot_counts": [
-            2,
-            1,
             2,
             0,
-            1,
+            0,
             1,
             0,
             1
@@ -243,52 +226,69 @@
           "repeat_varied": 3,
           "wrong": 4
         },
-        "32": {
+        "24": {
           "crashed": 0,
-          "exact": 9,
+          "exact": 12,
           "failed": 0,
           "mod8_slot_counts": [
             2,
-            1,
             2,
+            3,
             0,
-            2,
             1,
-            0,
-            1
+            1,
+            1,
+            2
           ],
-          "repeat_varied": 4,
-          "wrong": 5
+          "repeat_varied": 6,
+          "wrong": 7
+        },
+        "32": {
+          "crashed": 0,
+          "exact": 11,
+          "failed": 0,
+          "mod8_slot_counts": [
+            2,
+            2,
+            3,
+            0,
+            2,
+            1,
+            1,
+            2
+          ],
+          "repeat_varied": 7,
+          "wrong": 8
         },
         "8": {
           "crashed": 0,
-          "exact": 12,
+          "exact": 16,
           "failed": 1,
           "mod8_slot_counts": [
             1,
             0,
-            1,
+            2,
             0,
             0,
             0,
             0,
             1
           ],
-          "repeat_varied": 1,
-          "wrong": 2
+          "repeat_varied": 2,
+          "wrong": 3
         }
       },
-      "runs": 15,
+      "runs": 20,
       "status_counts": {
-        "exact": 9,
-        "fault": 5,
+        "exact": 11,
+        "fault": 8,
         "partial": 1
       }
     },
-    "total_records": 15,
+    "total_records": 20,
     "vector_status": {
-      "exact_all": 12,
-      "fault": 3
+      "exact_all": 14,
+      "fault": 6
     }
   }
 }
