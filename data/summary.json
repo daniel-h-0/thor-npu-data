@@ -1,6 +1,255 @@
 {
-  "generated_date": "2026-12-10",
+  "generated_date": "2026-12-11",
   "license": "CC0-1.0",
+  "odin2_portal": {
+    "by_bootloader_state": {},
+    "by_check_result": {},
+    "by_chip_sku": {},
+    "by_firmware": {},
+    "by_selinux": {},
+    "by_subset_parts": {},
+    "distinct_units": 0,
+    "dsp": {
+      "by_generation": {},
+      "by_hvx_128b": {},
+      "by_vtcm_mb": {},
+      "runs": 0,
+      "unsigned_pd_yes": 0
+    },
+    "lsfg": {
+      "motion_checksums": {},
+      "psnr_median_db": null,
+      "runs_with_dll": 0,
+      "runs_without_dll": 0,
+      "timings": {
+        "2x": {
+          "fast_enough": 0,
+          "max_ms": null,
+          "median_ms": null,
+          "min_ms": null,
+          "n": 0
+        },
+        "3x": {
+          "fast_enough": 0,
+          "max_ms": null,
+          "median_ms": null,
+          "min_ms": null,
+          "n": 0
+        },
+        "4x": {
+          "fast_enough": 0,
+          "max_ms": null,
+          "median_ms": null,
+          "min_ms": null,
+          "n": 0
+        }
+      }
+    },
+    "qnn_upscalers": {
+      "all_exact": 0,
+      "by_network": {
+        "artcnn-c4f16": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "fsrcnnx-16-0-4-1": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "quicksrnet-large": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "quicksrnet-medium": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "quicksrnet-medium-guard": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "quicksrnet-small": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "quicksrnet-small-guard": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "sesr-m11": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "sesr-m5": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        },
+        "sesr-m7": {
+          "exec_max_ms": null,
+          "exec_median_ms": null,
+          "exec_min_ms": null,
+          "failed": 0,
+          "not_tested": 0,
+          "ok": 0,
+          "prepare_median_ms": null,
+          "psnr_median_db": null,
+          "refused": 0,
+          "repeats_differ": 0
+        }
+      },
+      "none_exact": 0,
+      "partial": 0,
+      "runs": 0
+    },
+    "tensor": {
+      "by_width": {
+        "16": {
+          "crashed": 0,
+          "exact": 0,
+          "failed": 0,
+          "mod8_slot_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repeat_varied": 0,
+          "wrong": 0
+        },
+        "24": {
+          "crashed": 0,
+          "exact": 0,
+          "failed": 0,
+          "mod8_slot_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repeat_varied": 0,
+          "wrong": 0
+        },
+        "32": {
+          "crashed": 0,
+          "exact": 0,
+          "failed": 0,
+          "mod8_slot_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repeat_varied": 0,
+          "wrong": 0
+        },
+        "8": {
+          "crashed": 0,
+          "exact": 0,
+          "failed": 0,
+          "mod8_slot_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "repeat_varied": 0,
+          "wrong": 0
+        }
+      },
+      "runs": 0,
+      "status_counts": {}
+    },
+    "total_records": 0,
+    "vector_status": {}
+  },
   "other_devices": {
     "by_hexagon_generation": {
       "V79": 1
@@ -16,66 +265,66 @@
   "thor": {
     "by_bootloader_state": {
       "locked": 1,
-      "unlocked": 19
+      "unlocked": 21
     },
     "by_check_result": {
-      "eligible": 17,
-      "running": 3
+      "eligible": 18,
+      "running": 4
     },
     "by_chip_sku": {
-      "QCS_KALAMAP-3-AC": 20
+      "QCS_KALAMAP-3-AC": 22
     },
     "by_firmware": {
-      "Thor_V1.0.0.377_20260206_165408_user": 20
+      "Thor_V1.0.0.377_20260206_165408_user": 22
     },
     "by_selinux": {
-      "Permissive": 20
+      "Permissive": 22
     },
     "by_subset_parts": {
-      "8000": 20
+      "8000": 22
     },
-    "distinct_units": 20,
+    "distinct_units": 22,
     "dsp": {
       "by_generation": {
-        "V73": 14
+        "V73": 15
       },
       "by_hvx_128b": {
-        "4": 14
+        "4": 15
       },
       "by_vtcm_mb": {
-        "8 MiB": 14
+        "8 MiB": 15
       },
-      "runs": 14,
-      "unsigned_pd_yes": 14
+      "runs": 15,
+      "unsigned_pd_yes": 15
     },
     "lsfg": {
       "motion_checksums": {
-        "d4dfc9c6": 13
+        "d4dfc9c6": 14
       },
       "psnr_median_db": 36.6,
-      "runs_with_dll": 19,
+      "runs_with_dll": 21,
       "runs_without_dll": 1,
       "timings": {
         "2x": {
-          "fast_enough": 17,
+          "fast_enough": 19,
           "max_ms": 12.0,
           "median_ms": 11.3,
           "min_ms": 11.2,
-          "n": 17
+          "n": 19
         },
         "3x": {
-          "fast_enough": 17,
+          "fast_enough": 19,
           "max_ms": 20.7,
           "median_ms": 19.7,
           "min_ms": 19.4,
-          "n": 17
+          "n": 19
         },
         "4x": {
-          "fast_enough": 17,
+          "fast_enough": 19,
           "max_ms": 29.6,
           "median_ms": 28.0,
           "min_ms": 27.6,
-          "n": 17
+          "n": 19
         }
       }
     },
@@ -88,8 +337,8 @@
           "exec_min_ms": 1.68,
           "failed": 2,
           "not_tested": 0,
-          "ok": 8,
-          "prepare_median_ms": 4765.0,
+          "ok": 9,
+          "prepare_median_ms": 4705.0,
           "psnr_median_db": 45.43,
           "refused": 0,
           "repeats_differ": 2
@@ -100,8 +349,8 @@
           "exec_min_ms": 2.27,
           "failed": 3,
           "not_tested": 0,
-          "ok": 7,
-          "prepare_median_ms": 4201.5,
+          "ok": 8,
+          "prepare_median_ms": 4152.0,
           "psnr_median_db": 41.4,
           "refused": 0,
           "repeats_differ": 3
@@ -110,82 +359,82 @@
           "exec_max_ms": 11.67,
           "exec_median_ms": 11.61,
           "exec_min_ms": 11.51,
-          "failed": 5,
+          "failed": 6,
           "not_tested": 0,
           "ok": 5,
-          "prepare_median_ms": 2417.5,
+          "prepare_median_ms": 2421.0,
           "psnr_median_db": 44.13,
           "refused": 0,
-          "repeats_differ": 4
+          "repeats_differ": 5
         },
         "quicksrnet-medium": {
           "exec_max_ms": 1.79,
           "exec_median_ms": 1.61,
           "exec_min_ms": 1.57,
-          "failed": 5,
+          "failed": 6,
           "not_tested": 0,
           "ok": 5,
-          "prepare_median_ms": 1880.0,
+          "prepare_median_ms": 1900.0,
           "psnr_median_db": 43.48,
           "refused": 0,
-          "repeats_differ": 3
+          "repeats_differ": 4
         },
         "quicksrnet-medium-guard": {
-          "exec_max_ms": 5.24,
-          "exec_median_ms": 5.205,
+          "exec_max_ms": 5.25,
+          "exec_median_ms": 5.21,
           "exec_min_ms": 5.14,
-          "failed": 3,
+          "failed": 4,
           "not_tested": 0,
           "ok": 7,
-          "prepare_median_ms": 1028.0,
+          "prepare_median_ms": 1041.0,
           "psnr_median_db": 43.48,
           "refused": 0,
-          "repeats_differ": 1
+          "repeats_differ": 2
         },
         "quicksrnet-small": {
           "exec_max_ms": 1.38,
           "exec_median_ms": 1.01,
           "exec_min_ms": 0.97,
-          "failed": 5,
+          "failed": 6,
           "not_tested": 0,
           "ok": 5,
-          "prepare_median_ms": 659.5,
+          "prepare_median_ms": 659.0,
           "psnr_median_db": 41.68,
           "refused": 0,
-          "repeats_differ": 3
+          "repeats_differ": 4
         },
         "quicksrnet-small-guard": {
           "exec_max_ms": 2.74,
           "exec_median_ms": 2.68,
           "exec_min_ms": 2.64,
-          "failed": 3,
+          "failed": 4,
           "not_tested": 0,
           "ok": 7,
-          "prepare_median_ms": 987.5,
+          "prepare_median_ms": 1010.0,
           "psnr_median_db": 41.68,
           "refused": 0,
-          "repeats_differ": 1
+          "repeats_differ": 2
         },
         "sesr-m11": {
           "exec_max_ms": 4.7,
-          "exec_median_ms": 4.55,
+          "exec_median_ms": 4.56,
           "exec_min_ms": 4.5,
           "failed": 3,
           "not_tested": 0,
-          "ok": 7,
-          "prepare_median_ms": 5904.5,
+          "ok": 8,
+          "prepare_median_ms": 5816.0,
           "psnr_median_db": 42.15,
           "refused": 0,
           "repeats_differ": 3
         },
         "sesr-m5": {
           "exec_max_ms": 2.34,
-          "exec_median_ms": 2.235,
+          "exec_median_ms": 2.24,
           "exec_min_ms": 2.19,
           "failed": 2,
           "not_tested": 0,
-          "ok": 8,
-          "prepare_median_ms": 4983.5,
+          "ok": 9,
+          "prepare_median_ms": 5054.0,
           "psnr_median_db": 42.45,
           "refused": 0,
           "repeats_differ": 2
@@ -196,99 +445,99 @@
           "exec_min_ms": 2.66,
           "failed": 2,
           "not_tested": 0,
-          "ok": 8,
-          "prepare_median_ms": 3862.0,
+          "ok": 9,
+          "prepare_median_ms": 3895.0,
           "psnr_median_db": 42.45,
           "refused": 0,
           "repeats_differ": 2
         }
       },
       "none_exact": 2,
-      "partial": 4,
-      "runs": 10
+      "partial": 5,
+      "runs": 11
     },
     "tensor": {
       "by_width": {
         "16": {
           "crashed": 0,
-          "exact": 15,
+          "exact": 16,
           "failed": 0,
           "mod8_slot_counts": [
-            2,
+            3,
             0,
             2,
-            0,
-            0,
             1,
+            1,
+            2,
             0,
             1
           ],
-          "repeat_varied": 3,
-          "wrong": 4
+          "repeat_varied": 4,
+          "wrong": 5
         },
         "24": {
           "crashed": 0,
           "exact": 12,
           "failed": 0,
           "mod8_slot_counts": [
-            2,
-            2,
             3,
-            0,
+            2,
+            4,
             1,
-            1,
+            2,
+            2,
             1,
             2
           ],
-          "repeat_varied": 6,
-          "wrong": 7
+          "repeat_varied": 8,
+          "wrong": 9
         },
         "32": {
           "crashed": 0,
           "exact": 11,
           "failed": 0,
           "mod8_slot_counts": [
-            2,
-            2,
             3,
-            0,
-            2,
+            3,
+            4,
             1,
+            4,
+            2,
             1,
             2
           ],
-          "repeat_varied": 7,
-          "wrong": 8
+          "repeat_varied": 9,
+          "wrong": 10
         },
         "8": {
           "crashed": 0,
-          "exact": 16,
+          "exact": 17,
           "failed": 1,
           "mod8_slot_counts": [
-            1,
-            0,
             2,
             0,
-            0,
-            0,
+            2,
+            1,
+            1,
+            1,
             0,
             1
           ],
-          "repeat_varied": 2,
-          "wrong": 3
+          "repeat_varied": 3,
+          "wrong": 4
         }
       },
-      "runs": 20,
+      "runs": 22,
       "status_counts": {
         "exact": 11,
-        "fault": 8,
+        "fault": 10,
         "partial": 1
       }
     },
-    "total_records": 20,
+    "total_records": 22,
     "vector_status": {
-      "exact_all": 14,
-      "fault": 6
+      "exact_all": 15,
+      "fault": 7
     }
   }
 }
