@@ -1,67 +1,67 @@
 {
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-20",
   "license": "CC0-1.0",
   "odin2_portal": {
     "by_bootloader_state": {
-      "unlocked": 5
+      "unlocked": 6
     },
     "by_check_result": {
-      "eligible": 5
+      "eligible": 6
     },
     "by_chip_sku": {
-      "QCS_KALAMAP-3-AC": 5
+      "QCS_KALAMAP-3-AC": 6
     },
     "by_firmware": {
-      "Odin2Portal_V1.0.0.338_20260319_184645_user": 4,
+      "Odin2Portal_V1.0.0.338_20260319_184645_user": 5,
       "Odin2Portal_V1.0.0.457_20260907_202941_user": 1
     },
     "by_selinux": {
-      "Permissive": 5
+      "Permissive": 6
     },
     "by_subset_parts": {
-      "8000": 5
+      "8000": 6
     },
-    "distinct_units": 5,
+    "distinct_units": 6,
     "dsp": {
       "by_generation": {
-        "V73": 1
+        "V73": 2
       },
       "by_hvx_128b": {
-        "4": 1
+        "4": 2
       },
       "by_vtcm_mb": {
-        "8 MiB": 1
+        "8 MiB": 2
       },
-      "runs": 1,
-      "unsigned_pd_yes": 1
+      "runs": 2,
+      "unsigned_pd_yes": 2
     },
     "lsfg": {
       "motion_checksums": {},
-      "motion_varied": 1,
-      "psnr_median_db": 33.0,
-      "runs_with_dll": 4,
+      "motion_varied": 2,
+      "psnr_median_db": 34.45,
+      "runs_with_dll": 5,
       "runs_without_dll": 1,
       "timings": {
         "2x": {
-          "fast_enough": 3,
+          "fast_enough": 4,
           "max_ms": 11.3,
           "median_ms": 11.3,
           "min_ms": 11.1,
-          "n": 3
+          "n": 4
         },
         "3x": {
-          "fast_enough": 3,
+          "fast_enough": 4,
           "max_ms": 19.8,
-          "median_ms": 19.8,
+          "median_ms": 19.7,
           "min_ms": 19.3,
-          "n": 3
+          "n": 4
         },
         "4x": {
-          "fast_enough": 3,
+          "fast_enough": 4,
           "max_ms": 28.2,
           "median_ms": 28.0,
           "min_ms": 27.4,
-          "n": 3
+          "n": 4
         }
       }
     },
@@ -197,7 +197,7 @@
       "by_width": {
         "16": {
           "crashed": 0,
-          "exact": 1,
+          "exact": 2,
           "failed": 0,
           "mod8_slot_counts": [
             2,
@@ -214,7 +214,7 @@
         },
         "24": {
           "crashed": 0,
-          "exact": 1,
+          "exact": 2,
           "failed": 0,
           "mod8_slot_counts": [
             2,
@@ -231,7 +231,7 @@
         },
         "32": {
           "crashed": 0,
-          "exact": 1,
+          "exact": 2,
           "failed": 0,
           "mod8_slot_counts": [
             0,
@@ -248,7 +248,7 @@
         },
         "8": {
           "crashed": 0,
-          "exact": 1,
+          "exact": 2,
           "failed": 0,
           "mod8_slot_counts": [
             2,
@@ -264,15 +264,15 @@
           "wrong": 4
         }
       },
-      "runs": 5,
+      "runs": 6,
       "status_counts": {
-        "exact": 1,
+        "exact": 2,
         "fault": 4
       }
     },
-    "total_records": 5,
+    "total_records": 6,
     "vector_status": {
-      "fault": 5
+      "fault": 6
     }
   },
   "other_devices": {
@@ -290,283 +290,283 @@
   "thor": {
     "by_bootloader_state": {
       "locked": 2,
-      "unlocked": 62
+      "unlocked": 77
     },
     "by_check_result": {
-      "eligible": 59,
-      "running": 5
+      "eligible": 69,
+      "running": 10
     },
     "by_chip_sku": {
-      "QCS_KALAMAP-3-AC": 64
+      "QCS_KALAMAP-3-AC": 79
     },
     "by_firmware": {
       "Thor_V1.0.0.293_20251121_000958_user": 1,
-      "Thor_V1.0.0.377_20260206_165408_user": 60,
-      "Thor_V1.0.0.492_20261211_194829_user": 3
+      "Thor_V1.0.0.377_20260206_165408_user": 70,
+      "Thor_V1.0.0.492_20261211_194829_user": 8
     },
     "by_selinux": {
-      "Permissive": 64
+      "Permissive": 79
     },
     "by_subset_parts": {
-      "8000": 64
+      "8000": 79
     },
-    "distinct_units": 64,
+    "distinct_units": 79,
     "dsp": {
       "by_generation": {
-        "V73": 41
+        "V73": 47
       },
       "by_hvx_128b": {
-        "4": 41
+        "4": 47
       },
       "by_vtcm_mb": {
-        "8 MiB": 41
+        "8 MiB": 47
       },
-      "runs": 41,
-      "unsigned_pd_yes": 41
+      "runs": 47,
+      "unsigned_pd_yes": 47
     },
     "lsfg": {
       "motion_checksums": {
         "46c00fed": 1,
-        "d4dfc9c6": 40
+        "d4dfc9c6": 47
       },
-      "motion_varied": 1,
+      "motion_varied": 3,
       "psnr_median_db": 36.6,
-      "runs_with_dll": 58,
+      "runs_with_dll": 72,
       "runs_without_dll": 6,
       "timings": {
         "2x": {
-          "fast_enough": 52,
-          "max_ms": 12.0,
-          "median_ms": 11.4,
-          "min_ms": 11.1,
-          "n": 52
+          "fast_enough": 63,
+          "max_ms": 12.3,
+          "median_ms": 11.3,
+          "min_ms": 11.0,
+          "n": 63
         },
         "3x": {
-          "fast_enough": 52,
-          "max_ms": 20.8,
+          "fast_enough": 63,
+          "max_ms": 20.9,
           "median_ms": 19.7,
-          "min_ms": 19.3,
-          "n": 52
+          "min_ms": 19.2,
+          "n": 63
         },
         "4x": {
-          "fast_enough": 52,
+          "fast_enough": 63,
           "max_ms": 29.8,
           "median_ms": 28.0,
-          "min_ms": 27.5,
-          "n": 52
+          "min_ms": 27.3,
+          "n": 63
         }
       }
     },
     "qnn_upscalers": {
-      "all_exact": 10,
+      "all_exact": 11,
       "by_network": {
         "artcnn-c4f16": {
           "exec_max_ms": 2.04,
-          "exec_median_ms": 1.76,
+          "exec_median_ms": 1.75,
           "exec_min_ms": 1.68,
-          "failed": 11,
+          "failed": 14,
           "not_tested": 0,
-          "ok": 16,
-          "prepare_median_ms": 5150.0,
+          "ok": 19,
+          "prepare_median_ms": 5040.0,
           "psnr_median_db": 45.43,
           "refused": 0,
-          "repeats_differ": 9
+          "repeats_differ": 11
         },
         "fsrcnnx-16-0-4-1": {
           "exec_max_ms": 2.51,
           "exec_median_ms": 2.33,
-          "exec_min_ms": 2.27,
-          "failed": 12,
+          "exec_min_ms": 2.25,
+          "failed": 15,
           "not_tested": 0,
-          "ok": 15,
-          "prepare_median_ms": 4292.0,
+          "ok": 18,
+          "prepare_median_ms": 4152.0,
           "psnr_median_db": 41.4,
           "refused": 0,
-          "repeats_differ": 10
+          "repeats_differ": 12
         },
         "quicksrnet-large": {
           "exec_max_ms": 12.11,
           "exec_median_ms": 11.62,
           "exec_min_ms": 11.51,
-          "failed": 16,
+          "failed": 20,
           "not_tested": 0,
-          "ok": 11,
-          "prepare_median_ms": 2471.0,
+          "ok": 13,
+          "prepare_median_ms": 2466.0,
           "psnr_median_db": 44.13,
           "refused": 0,
-          "repeats_differ": 13
+          "repeats_differ": 14
         },
         "quicksrnet-medium": {
           "exec_max_ms": 1.79,
           "exec_median_ms": 1.63,
           "exec_min_ms": 1.57,
-          "failed": 16,
+          "failed": 20,
           "not_tested": 0,
-          "ok": 11,
-          "prepare_median_ms": 2012.0,
+          "ok": 13,
+          "prepare_median_ms": 1996.0,
           "psnr_median_db": 43.48,
           "refused": 0,
-          "repeats_differ": 12
+          "repeats_differ": 13
         },
         "quicksrnet-medium-guard": {
           "exec_max_ms": 5.34,
           "exec_median_ms": 5.21,
           "exec_min_ms": 5.14,
-          "failed": 14,
+          "failed": 17,
           "not_tested": 0,
-          "ok": 13,
-          "prepare_median_ms": 1113.0,
+          "ok": 16,
+          "prepare_median_ms": 1112.0,
           "psnr_median_db": 43.48,
           "refused": 0,
           "repeats_differ": 10
         },
         "quicksrnet-small": {
           "exec_max_ms": 1.38,
-          "exec_median_ms": 1.03,
+          "exec_median_ms": 1.02,
           "exec_min_ms": 0.97,
-          "failed": 16,
+          "failed": 20,
           "not_tested": 0,
-          "ok": 11,
-          "prepare_median_ms": 696.0,
+          "ok": 13,
+          "prepare_median_ms": 673.0,
           "psnr_median_db": 41.67,
           "refused": 0,
-          "repeats_differ": 12
+          "repeats_differ": 13
         },
         "quicksrnet-small-guard": {
           "exec_max_ms": 2.86,
           "exec_median_ms": 2.69,
-          "exec_min_ms": 2.64,
-          "failed": 14,
+          "exec_min_ms": 2.63,
+          "failed": 17,
           "not_tested": 0,
-          "ok": 13,
-          "prepare_median_ms": 1025.0,
+          "ok": 16,
+          "prepare_median_ms": 1024.0,
           "psnr_median_db": 41.68,
           "refused": 0,
           "repeats_differ": 10
         },
         "sesr-m11": {
           "exec_max_ms": 5.75,
-          "exec_median_ms": 4.62,
+          "exec_median_ms": 4.61,
           "exec_min_ms": 4.5,
-          "failed": 12,
+          "failed": 15,
           "not_tested": 0,
-          "ok": 15,
-          "prepare_median_ms": 6147.0,
+          "ok": 18,
+          "prepare_median_ms": 6132.0,
           "psnr_median_db": 42.15,
           "refused": 0,
-          "repeats_differ": 10
+          "repeats_differ": 12
         },
         "sesr-m5": {
           "exec_max_ms": 2.34,
           "exec_median_ms": 2.25,
           "exec_min_ms": 2.19,
-          "failed": 11,
+          "failed": 14,
           "not_tested": 0,
-          "ok": 16,
-          "prepare_median_ms": 5345.0,
+          "ok": 19,
+          "prepare_median_ms": 5246.0,
           "psnr_median_db": 42.45,
           "refused": 0,
-          "repeats_differ": 9
+          "repeats_differ": 11
         },
         "sesr-m7": {
           "exec_max_ms": 2.82,
           "exec_median_ms": 2.73,
           "exec_min_ms": 2.66,
-          "failed": 11,
+          "failed": 14,
           "not_tested": 0,
-          "ok": 16,
-          "prepare_median_ms": 3992.0,
+          "ok": 19,
+          "prepare_median_ms": 3945.0,
           "psnr_median_db": 42.45,
           "refused": 0,
-          "repeats_differ": 9
+          "repeats_differ": 11
         }
       },
-      "none_exact": 11,
-      "partial": 6,
-      "runs": 27
+      "none_exact": 12,
+      "partial": 10,
+      "runs": 33
     },
     "tensor": {
       "by_width": {
         "16": {
           "crashed": 0,
-          "exact": 45,
+          "exact": 49,
           "failed": 0,
           "mod8_slot_counts": [
-            8,
-            2,
-            5,
-            2,
-            3,
-            5,
+            9,
             4,
-            2
+            10,
+            4,
+            6,
+            5,
+            6,
+            3
           ],
-          "repeat_varied": 14,
-          "wrong": 17
+          "repeat_varied": 20,
+          "wrong": 25
         },
         "24": {
           "crashed": 0,
-          "exact": 33,
+          "exact": 37,
           "failed": 0,
           "mod8_slot_counts": [
+            13,
             12,
+            17,
+            7,
+            11,
             9,
-            12,
-            5,
-            8,
-            8,
-            8,
-            6
+            10,
+            8
           ],
-          "repeat_varied": 22,
-          "wrong": 29
+          "repeat_varied": 29,
+          "wrong": 37
         },
         "32": {
           "crashed": 0,
-          "exact": 33,
+          "exact": 37,
           "failed": 0,
           "mod8_slot_counts": [
-            12,
-            8,
-            11,
-            6,
             13,
             9,
-            7,
-            5
+            15,
+            8,
+            16,
+            11,
+            9,
+            7
           ],
-          "repeat_varied": 24,
-          "wrong": 29
+          "repeat_varied": 30,
+          "wrong": 37
         },
         "8": {
           "crashed": 1,
-          "exact": 51,
-          "failed": 1,
+          "exact": 55,
+          "failed": 3,
           "mod8_slot_counts": [
-            4,
-            2,
-            4,
-            1,
+            5,
             3,
+            8,
             3,
-            4,
-            2
+            6,
+            3,
+            5,
+            3
           ],
-          "repeat_varied": 7,
-          "wrong": 11
+          "repeat_varied": 11,
+          "wrong": 19
         }
       },
-      "runs": 64,
+      "runs": 78,
       "status_counts": {
-        "exact": 32,
-        "fault": 30,
-        "partial": 2
+        "exact": 36,
+        "fault": 38,
+        "partial": 4
       }
     },
-    "total_records": 64,
+    "total_records": 79,
     "vector_status": {
-      "exact_all": 46,
-      "fault": 18
+      "exact_all": 53,
+      "fault": 25
     }
   }
 }
