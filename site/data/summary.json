@@ -294,28 +294,28 @@
   "thor": {
     "by_bootloader_state": {
       "locked": 2,
-      "unlocked": 123
+      "unlocked": 124
     },
     "by_check_result": {
-      "eligible": 110,
+      "eligible": 111,
       "running": 15
     },
     "by_chip_sku": {
-      "QCS_KALAMAP-3-AC": 125
+      "QCS_KALAMAP-3-AC": 126
     },
     "by_firmware": {
       "Thor_V1.0.0.293_20251121_000958_user": 1,
       "Thor_V1.0.0.360_20260112_221748_user": 1,
-      "Thor_V1.0.0.377_20260206_165408_user": 105,
+      "Thor_V1.0.0.377_20260206_165408_user": 106,
       "Thor_V1.0.0.492_20261211_194829_user": 18
     },
     "by_selinux": {
-      "Permissive": 125
+      "Permissive": 126
     },
     "by_subset_parts": {
-      "8000": 125
+      "8000": 126
     },
-    "distinct_units": 125,
+    "distinct_units": 126,
     "dsp": {
       "by_generation": {
         "V73": 76
@@ -337,29 +337,29 @@
       },
       "motion_varied": 7,
       "psnr_median_db": 36.6,
-      "runs_with_dll": 102,
+      "runs_with_dll": 103,
       "runs_without_dll": 20,
       "timings": {
         "2x": {
-          "fast_enough": 86,
+          "fast_enough": 87,
           "max_ms": 12.3,
           "median_ms": 11.3,
           "min_ms": 11.0,
-          "n": 86
+          "n": 87
         },
         "3x": {
-          "fast_enough": 86,
+          "fast_enough": 87,
           "max_ms": 20.9,
           "median_ms": 19.7,
           "min_ms": 19.2,
-          "n": 86
+          "n": 87
         },
         "4x": {
-          "fast_enough": 86,
+          "fast_enough": 87,
           "max_ms": 30.3,
           "median_ms": 28.0,
           "min_ms": 27.3,
-          "n": 86
+          "n": 87
         }
       }
     },
@@ -500,15 +500,15 @@
           "mod8_slot_counts": [
             13,
             12,
-            16,
+            17,
             6,
             10,
             9,
             11,
             6
           ],
-          "repeat_varied": 29,
-          "wrong": 42
+          "repeat_varied": 30,
+          "wrong": 43
         },
         "24": {
           "crashed": 0,
@@ -517,15 +517,15 @@
           "mod8_slot_counts": [
             17,
             22,
-            21,
+            22,
             8,
             13,
             13,
             15,
             12
           ],
-          "repeat_varied": 38,
-          "wrong": 55
+          "repeat_varied": 39,
+          "wrong": 56
         },
         "32": {
           "crashed": 0,
@@ -534,15 +534,15 @@
           "mod8_slot_counts": [
             19,
             18,
-            20,
-            9,
             21,
-            15,
+            9,
+            22,
+            16,
             15,
             11
           ],
-          "repeat_varied": 40,
-          "wrong": 58
+          "repeat_varied": 41,
+          "wrong": 59
         },
         "8": {
           "crashed": 2,
@@ -551,28 +551,28 @@
           "mod8_slot_counts": [
             8,
             8,
-            10,
+            11,
             3,
             10,
             5,
             10,
             3
           ],
-          "repeat_varied": 18,
-          "wrong": 32
+          "repeat_varied": 19,
+          "wrong": 33
         }
       },
-      "runs": 122,
+      "runs": 123,
       "status_counts": {
         "exact": 57,
-        "fault": 59,
+        "fault": 60,
         "partial": 6
       }
     },
-    "total_records": 125,
+    "total_records": 126,
     "vector_status": {
       "exact_all": 82,
-      "fault": 40
+      "fault": 41
     }
   }
 }
