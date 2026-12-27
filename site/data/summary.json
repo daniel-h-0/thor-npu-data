@@ -1,27 +1,28 @@
 {
-  "generated_date": "2026-12-21",
+  "generated_date": "2026-12-27",
   "license": "CC0-1.0",
   "odin2_portal": {
     "by_bootloader_state": {
-      "unlocked": 6
+      "unlocked": 7
     },
     "by_check_result": {
-      "eligible": 6
+      "eligible": 6,
+      "running": 1
     },
     "by_chip_sku": {
-      "QCS_KALAMAP-3-AC": 6
+      "QCS_KALAMAP-3-AC": 7
     },
     "by_firmware": {
-      "Odin2Portal_V1.0.0.338_20260319_184645_user": 5,
+      "Odin2Portal_V1.0.0.338_20260319_184645_user": 6,
       "Odin2Portal_V1.0.0.457_20260907_202941_user": 1
     },
     "by_selinux": {
-      "Permissive": 6
+      "Permissive": 7
     },
     "by_subset_parts": {
-      "8000": 6
+      "8000": 7
     },
-    "distinct_units": 6,
+    "distinct_units": 7,
     "dsp": {
       "by_generation": {
         "V73": 2
@@ -36,32 +37,34 @@
       "unsigned_pd_yes": 2
     },
     "lsfg": {
-      "motion_checksums": {},
+      "motion_checksums": {
+        "d4dfc9c6": 1
+      },
       "motion_varied": 2,
-      "psnr_median_db": 34.45,
-      "runs_with_dll": 5,
+      "psnr_median_db": 35.9,
+      "runs_with_dll": 6,
       "runs_without_dll": 1,
       "timings": {
         "2x": {
-          "fast_enough": 4,
-          "max_ms": 11.3,
+          "fast_enough": 5,
+          "max_ms": 11.4,
           "median_ms": 11.3,
           "min_ms": 11.1,
-          "n": 4
+          "n": 5
         },
         "3x": {
-          "fast_enough": 4,
+          "fast_enough": 5,
           "max_ms": 19.8,
-          "median_ms": 19.7,
+          "median_ms": 19.8,
           "min_ms": 19.3,
-          "n": 4
+          "n": 5
         },
         "4x": {
-          "fast_enough": 4,
+          "fast_enough": 5,
           "max_ms": 28.2,
           "median_ms": 28.0,
           "min_ms": 27.4,
-          "n": 4
+          "n": 5
         }
       }
     },
@@ -197,7 +200,7 @@
       "by_width": {
         "16": {
           "crashed": 0,
-          "exact": 2,
+          "exact": 3,
           "failed": 0,
           "mod8_slot_counts": [
             2,
@@ -214,7 +217,7 @@
         },
         "24": {
           "crashed": 0,
-          "exact": 2,
+          "exact": 3,
           "failed": 0,
           "mod8_slot_counts": [
             2,
@@ -231,7 +234,7 @@
         },
         "32": {
           "crashed": 0,
-          "exact": 2,
+          "exact": 3,
           "failed": 0,
           "mod8_slot_counts": [
             0,
@@ -248,7 +251,7 @@
         },
         "8": {
           "crashed": 0,
-          "exact": 2,
+          "exact": 3,
           "failed": 0,
           "mod8_slot_counts": [
             2,
@@ -264,14 +267,15 @@
           "wrong": 4
         }
       },
-      "runs": 6,
+      "runs": 7,
       "status_counts": {
-        "exact": 2,
+        "exact": 3,
         "fault": 4
       }
     },
-    "total_records": 6,
+    "total_records": 7,
     "vector_status": {
+      "exact_all": 1,
       "fault": 6
     }
   },
@@ -290,283 +294,285 @@
   "thor": {
     "by_bootloader_state": {
       "locked": 2,
-      "unlocked": 86
+      "unlocked": 123
     },
     "by_check_result": {
-      "eligible": 77,
-      "running": 11
+      "eligible": 110,
+      "running": 15
     },
     "by_chip_sku": {
-      "QCS_KALAMAP-3-AC": 88
+      "QCS_KALAMAP-3-AC": 125
     },
     "by_firmware": {
       "Thor_V1.0.0.293_20251121_000958_user": 1,
-      "Thor_V1.0.0.377_20260206_165408_user": 78,
-      "Thor_V1.0.0.492_20261211_194829_user": 9
+      "Thor_V1.0.0.360_20260112_221748_user": 1,
+      "Thor_V1.0.0.377_20260206_165408_user": 105,
+      "Thor_V1.0.0.492_20261211_194829_user": 18
     },
     "by_selinux": {
-      "Permissive": 88
+      "Permissive": 125
     },
     "by_subset_parts": {
-      "8000": 88
+      "8000": 125
     },
-    "distinct_units": 88,
+    "distinct_units": 125,
     "dsp": {
       "by_generation": {
-        "V73": 57
+        "V73": 76
       },
       "by_hvx_128b": {
-        "4": 57
+        "4": 76
       },
       "by_vtcm_mb": {
-        "8 MiB": 57
+        "8 MiB": 76
       },
-      "runs": 57,
-      "unsigned_pd_yes": 57
+      "runs": 76,
+      "unsigned_pd_yes": 76
     },
     "lsfg": {
       "motion_checksums": {
         "46c00fed": 1,
-        "d4dfc9c6": 52
+        "7aab9cbc": 1,
+        "d4dfc9c6": 64
       },
-      "motion_varied": 4,
+      "motion_varied": 7,
       "psnr_median_db": 36.6,
-      "runs_with_dll": 80,
-      "runs_without_dll": 7,
+      "runs_with_dll": 102,
+      "runs_without_dll": 20,
       "timings": {
         "2x": {
-          "fast_enough": 68,
+          "fast_enough": 86,
           "max_ms": 12.3,
           "median_ms": 11.3,
           "min_ms": 11.0,
-          "n": 68
+          "n": 86
         },
         "3x": {
-          "fast_enough": 68,
+          "fast_enough": 86,
           "max_ms": 20.9,
           "median_ms": 19.7,
           "min_ms": 19.2,
-          "n": 68
+          "n": 86
         },
         "4x": {
-          "fast_enough": 68,
+          "fast_enough": 86,
           "max_ms": 30.3,
           "median_ms": 28.0,
           "min_ms": 27.3,
-          "n": 68
+          "n": 86
         }
       }
     },
     "qnn_upscalers": {
-      "all_exact": 12,
+      "all_exact": 17,
       "by_network": {
         "artcnn-c4f16": {
           "exec_max_ms": 2.04,
-          "exec_median_ms": 1.75,
+          "exec_median_ms": 1.74,
           "exec_min_ms": 1.68,
-          "failed": 18,
+          "failed": 25,
           "not_tested": 0,
-          "ok": 22,
-          "prepare_median_ms": 5051.5,
+          "ok": 29,
+          "prepare_median_ms": 5032.5,
           "psnr_median_db": 45.43,
           "refused": 0,
-          "repeats_differ": 13
+          "repeats_differ": 16
         },
         "fsrcnnx-16-0-4-1": {
           "exec_max_ms": 2.6,
           "exec_median_ms": 2.33,
           "exec_min_ms": 2.25,
-          "failed": 19,
+          "failed": 26,
           "not_tested": 0,
-          "ok": 21,
-          "prepare_median_ms": 4206.0,
+          "ok": 28,
+          "prepare_median_ms": 4147.0,
           "psnr_median_db": 41.4,
           "refused": 0,
-          "repeats_differ": 13
+          "repeats_differ": 17
         },
         "quicksrnet-large": {
           "exec_max_ms": 12.11,
           "exec_median_ms": 11.62,
           "exec_min_ms": 11.51,
-          "failed": 26,
+          "failed": 34,
           "not_tested": 0,
-          "ok": 14,
-          "prepare_median_ms": 2507.5,
+          "ok": 20,
+          "prepare_median_ms": 2468.5,
           "psnr_median_db": 44.13,
           "refused": 0,
-          "repeats_differ": 17
+          "repeats_differ": 21
         },
         "quicksrnet-medium": {
           "exec_max_ms": 1.74,
           "exec_median_ms": 1.63,
           "exec_min_ms": 1.57,
-          "failed": 26,
+          "failed": 33,
           "not_tested": 0,
-          "ok": 14,
-          "prepare_median_ms": 2002.0,
-          "psnr_median_db": 43.475,
-          "refused": 0,
-          "repeats_differ": 15
-        },
-        "quicksrnet-medium-guard": {
-          "exec_max_ms": 5.34,
-          "exec_median_ms": 5.21,
-          "exec_min_ms": 5.14,
-          "failed": 23,
-          "not_tested": 0,
-          "ok": 17,
-          "prepare_median_ms": 1110.0,
+          "ok": 21,
+          "prepare_median_ms": 1995.0,
           "psnr_median_db": 43.48,
           "refused": 0,
-          "repeats_differ": 12
+          "repeats_differ": 18
+        },
+        "quicksrnet-medium-guard": {
+          "exec_max_ms": 5.36,
+          "exec_median_ms": 5.21,
+          "exec_min_ms": 5.14,
+          "failed": 30,
+          "not_tested": 0,
+          "ok": 24,
+          "prepare_median_ms": 1093.5,
+          "psnr_median_db": 43.48,
+          "refused": 0,
+          "repeats_differ": 14
         },
         "quicksrnet-small": {
           "exec_max_ms": 1.38,
           "exec_median_ms": 1.02,
           "exec_min_ms": 0.97,
-          "failed": 26,
-          "not_tested": 0,
-          "ok": 14,
-          "prepare_median_ms": 674.0,
-          "psnr_median_db": 41.67,
-          "refused": 0,
-          "repeats_differ": 15
-        },
-        "quicksrnet-small-guard": {
-          "exec_max_ms": 2.93,
-          "exec_median_ms": 2.695,
-          "exec_min_ms": 2.63,
-          "failed": 23,
-          "not_tested": 0,
-          "ok": 17,
-          "prepare_median_ms": 1023.0,
-          "psnr_median_db": 41.68,
-          "refused": 0,
-          "repeats_differ": 12
-        },
-        "sesr-m11": {
-          "exec_max_ms": 5.75,
-          "exec_median_ms": 4.61,
-          "exec_min_ms": 4.5,
-          "failed": 19,
+          "failed": 33,
           "not_tested": 0,
           "ok": 21,
-          "prepare_median_ms": 6150.0,
-          "psnr_median_db": 42.15,
+          "prepare_median_ms": 671.5,
+          "psnr_median_db": 41.67,
+          "refused": 0,
+          "repeats_differ": 18
+        },
+        "quicksrnet-small-guard": {
+          "exec_max_ms": 3.6,
+          "exec_median_ms": 2.7,
+          "exec_min_ms": 2.63,
+          "failed": 30,
+          "not_tested": 0,
+          "ok": 24,
+          "prepare_median_ms": 1025.5,
+          "psnr_median_db": 41.68,
           "refused": 0,
           "repeats_differ": 14
+        },
+        "sesr-m11": {
+          "exec_max_ms": 6.41,
+          "exec_median_ms": 4.61,
+          "exec_min_ms": 4.5,
+          "failed": 26,
+          "not_tested": 0,
+          "ok": 28,
+          "prepare_median_ms": 6139.5,
+          "psnr_median_db": 42.15,
+          "refused": 0,
+          "repeats_differ": 17
         },
         "sesr-m5": {
           "exec_max_ms": 2.47,
           "exec_median_ms": 2.26,
           "exec_min_ms": 2.19,
-          "failed": 18,
+          "failed": 25,
           "not_tested": 0,
-          "ok": 22,
+          "ok": 29,
           "prepare_median_ms": 5246.5,
           "psnr_median_db": 42.45,
           "refused": 0,
-          "repeats_differ": 12
+          "repeats_differ": 15
         },
         "sesr-m7": {
-          "exec_max_ms": 2.82,
+          "exec_max_ms": 2.9,
           "exec_median_ms": 2.73,
           "exec_min_ms": 2.66,
-          "failed": 18,
+          "failed": 23,
           "not_tested": 0,
-          "ok": 22,
+          "ok": 31,
           "prepare_median_ms": 3908.5,
           "psnr_median_db": 42.45,
           "refused": 0,
-          "repeats_differ": 12
+          "repeats_differ": 15
         }
       },
-      "none_exact": 16,
-      "partial": 12,
-      "runs": 40
+      "none_exact": 21,
+      "partial": 16,
+      "runs": 54
     },
     "tensor": {
       "by_width": {
         "16": {
           "crashed": 0,
-          "exact": 54,
-          "failed": 0,
-          "mod8_slot_counts": [
-            9,
-            4,
-            11,
-            5,
-            8,
-            7,
-            6,
-            5
-          ],
-          "repeat_varied": 21,
-          "wrong": 29
-        },
-        "24": {
-          "crashed": 0,
-          "exact": 42,
+          "exact": 75,
           "failed": 0,
           "mod8_slot_counts": [
             13,
             12,
-            18,
+            16,
+            6,
+            10,
+            9,
+            11,
+            6
+          ],
+          "repeat_varied": 29,
+          "wrong": 42
+        },
+        "24": {
+          "crashed": 0,
+          "exact": 61,
+          "failed": 1,
+          "mod8_slot_counts": [
+            17,
+            22,
+            21,
             8,
             13,
-            11,
-            10,
-            10
+            13,
+            15,
+            12
           ],
-          "repeat_varied": 30,
-          "wrong": 41
+          "repeat_varied": 38,
+          "wrong": 55
         },
         "32": {
           "crashed": 0,
-          "exact": 42,
+          "exact": 59,
           "failed": 0,
           "mod8_slot_counts": [
-            13,
-            9,
-            16,
-            9,
+            19,
             18,
-            13,
+            20,
             9,
-            9
+            21,
+            15,
+            15,
+            11
           ],
-          "repeat_varied": 31,
-          "wrong": 41
+          "repeat_varied": 40,
+          "wrong": 58
         },
         "8": {
-          "crashed": 1,
-          "exact": 62,
+          "crashed": 2,
+          "exact": 85,
           "failed": 3,
           "mod8_slot_counts": [
-            5,
-            3,
             8,
-            3,
             8,
+            10,
+            3,
+            10,
             5,
-            5,
+            10,
             3
           ],
-          "repeat_varied": 12,
-          "wrong": 21
+          "repeat_varied": 18,
+          "wrong": 32
         }
       },
-      "runs": 87,
+      "runs": 122,
       "status_counts": {
-        "exact": 41,
-        "fault": 42,
-        "partial": 4
+        "exact": 57,
+        "fault": 59,
+        "partial": 6
       }
     },
-    "total_records": 88,
+    "total_records": 125,
     "vector_status": {
-      "exact_all": 60,
-      "fault": 27
+      "exact_all": 82,
+      "fault": 40
     }
   }
 }
